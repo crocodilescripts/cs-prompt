@@ -1,11 +1,11 @@
 -- CS Prompt by Crocodile Scripts (byCrocodile) - https://cs-script-s.tebex.store
--- Free to use and modify (MIT licence, see LICENSE). Keep this credit.
+-- Free to use and modify (CC BY-NC 4.0, see LICENSE). Keep this credit. Not for sale.
 fx_version 'cerulean'
 game 'gta5'
 lua54 'yes'
 
 author 'byCrocodile'
-license 'MIT'
+license 'CC-BY-NC-4.0'
 description 'CS Prompt: interaction prompt shown at the bottom, next to the radar'
 version '1.1.1'
 
