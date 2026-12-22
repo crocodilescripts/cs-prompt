@@ -7,7 +7,7 @@ lua54 'yes'
 author 'byCrocodile'
 license 'CC-BY-NC-4.0'
 description 'CS Prompt: interaction prompt shown at the bottom, next to the radar'
-version '1.1.1'
+version '1.1.2'
 
 ui_page 'html/index.html'
 
