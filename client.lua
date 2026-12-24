@@ -1,6 +1,6 @@
 -- CS Prompt
 -- Other resources call:
---   exports['cs-prompt']:Show('id', { key = 'E', text = 'Vorbește cu dealerul' })
+--   exports['cs-prompt']:Show('id', { key = 'E', text = 'Vorbeste cu dealerul' })
 --   exports['cs-prompt']:Hide('id')
 -- Several prompts can be active at once; the last one shown is displayed.
 

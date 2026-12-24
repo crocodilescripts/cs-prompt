@@ -36,7 +36,7 @@
   if (/demo/.test(location.hash)) {
     document.body.style.background = 'linear-gradient(#556, #223)';
     keyEl.textContent = 'E';
-    textEl.textContent = 'Vorbește cu dealerul';
+    textEl.textContent = 'Vorbeste cu dealerul';
     place({ left: 0.015, bottom: 0.03, width: 0.1406 });
     box.classList.add('is-on');
   }
